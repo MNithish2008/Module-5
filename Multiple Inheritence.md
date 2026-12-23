@@ -24,6 +24,28 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-Add code here
+class Calculation1:
+    def Summation(self, a, b):
+        print("Addition =", a + b)
+
+
+class Calculation2:
+    def Subtraction(self, a, b):
+        print("Subtraction =", a - b)
+
+
+class Calculation3(Calculation1, Calculation2):
+    def Division(self, a, b):
+        print("Division =", a / b)
+
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+obj = Calculation3()
+
+obj.Summation(a, b)
+obj.Subtraction(a, b)
+obj.Division(a, b)
 ## Output Example
 
